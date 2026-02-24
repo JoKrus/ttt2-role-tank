@@ -17,7 +17,7 @@ function ROLE:PreInitialize()
         minPlayers = 5,
         minKarma = 400,
         togglable = true,
-        random = 20
+        random = 15
     }
 end
 
